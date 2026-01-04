@@ -1,3 +1,3 @@
 let a = "hello incheon";
 
-let b = () => console.log("hi")
+let b = () => {return console.log("hi")}
